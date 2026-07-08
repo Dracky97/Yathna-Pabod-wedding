@@ -195,10 +195,11 @@ export default function App() {
               <p className="text-white/70 tracking-widest text-sm uppercase mb-8">Location</p>
               
               <h3 className="text-xl font-medium mb-2">
-                Thidasa Serenity<br />
-                Outdoor Garden
+                Thidasa Serenity
               </h3>
               <p className="text-white/80 font-light leading-relaxed mb-6">
+                Outdoor Garden<br />
+                <br />
                 Piliyandala<br />
                 Sri Lanka
               </p>
